@@ -239,6 +239,11 @@
         "type": "image"
       },
       {
+        "name": "坐姿fj.jpg",
+        "path": "图片/坐姿fj.jpg",
+        "type": "image"
+      },
+      {
         "name": "好人老蒋.jpg",
         "path": "图片/好人老蒋.jpg",
         "type": "image"
