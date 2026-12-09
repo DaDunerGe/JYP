@@ -5,6 +5,12 @@ on:
     branches: [main]
     paths-ignore:
       - 'files/files.json'
+  workflow_dispatch:
+
+# 同一时间只跑一个清单任务，新的推送会取消旧的，避免并发 push 撞车
+concurrency:
+  group: update-manifest
+  cancel-in-progress: true
 
 jobs:
   build:
@@ -13,6 +19,8 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Generate manifest
         run: |
@@ -58,5 +66,18 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add files/files.json
-          git diff --quiet && git diff --staged --quiet || git commit -m "chore: 自动更新文件清单"
-          git push
+          if git diff --staged --quiet; then
+            echo "清单无变化，跳过提交"
+            exit 0
+          fi
+          git commit -m "chore: 自动更新文件清单"
+          for i in 1 2 3 4 5; do
+            if git pull --rebase origin main && git push; then
+              echo "推送成功"
+              exit 0
+            fi
+            echo "第 $i 次推送失败，稍后重试…"
+            sleep 3
+          done
+          echo "多次重试后仍推送失败"
+          exit 1
