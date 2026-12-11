@@ -597,6 +597,18 @@
     ]
   },
   {
+    "name": "酱一瓶2",
+    "path": "酱一瓶2",
+    "type": "folder",
+    "children": [
+      {
+        "name": "酱一瓶2.jpg",
+        "path": "酱一瓶2/酱一瓶2.jpg",
+        "type": "image"
+      }
+    ]
+  },
+  {
     "name": "（AAAAAA）v1.1更新.txt",
     "path": "（AAAAAA）v1.1更新.txt",
     "type": "text"
