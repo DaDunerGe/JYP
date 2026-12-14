@@ -351,6 +351,18 @@
     ]
   },
   {
+    "name": "磁悬浮傅钧受力分析",
+    "path": "磁悬浮傅钧受力分析",
+    "type": "folder",
+    "children": [
+      {
+        "name": "磁悬浮傅钧受力分析.jpg",
+        "path": "磁悬浮傅钧受力分析/磁悬浮傅钧受力分析.jpg",
+        "type": "image"
+      }
+    ]
+  },
+  {
     "name": "老蒋语录",
     "path": "老蒋语录",
     "type": "folder",
