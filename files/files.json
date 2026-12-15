@@ -568,11 +568,6 @@
         "type": "text"
       },
       {
-        "name": "表扬.txt",
-        "path": "老蒋语录/表扬.txt",
-        "type": "text"
-      },
-      {
         "name": "贴条.txt",
         "path": "老蒋语录/贴条.txt",
         "type": "text"
