@@ -578,11 +578,6 @@
         "type": "text"
       },
       {
-        "name": "表扬.txt",
-        "path": "老蒋语录/表扬.txt",
-        "type": "text"
-      },
-      {
         "name": "贴条.txt",
         "path": "老蒋语录/贴条.txt",
         "type": "text"
@@ -673,11 +668,6 @@
   {
     "name": "匠心育人三十载 支教拓荒践初心——蒋怡萍.txt",
     "path": "匠心育人三十载 支教拓荒践初心——蒋怡萍.txt",
-    "type": "text"
-  },
-  {
-    "name": "表扬.txt",
-    "path": "表扬.txt",
     "type": "text"
   }
 ]
