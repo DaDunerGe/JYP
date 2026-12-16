@@ -107,6 +107,11 @@
             "type": "image"
           },
           {
+            "name": "实验室制取face.jpg",
+            "path": "图片/表情包/实验室制取face.jpg",
+            "type": "image"
+          },
+          {
             "name": "我有一计.png",
             "path": "图片/表情包/我有一计.png",
             "type": "image"
