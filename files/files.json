@@ -428,11 +428,6 @@
         "type": "text"
       },
       {
-        "name": "jyp.txt",
-        "path": "老蒋语录/jyp.txt",
-        "type": "text"
-      },
-      {
         "name": "PPT.txt",
         "path": "老蒋语录/PPT.txt",
         "type": "text"
