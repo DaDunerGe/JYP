@@ -720,5 +720,10 @@
     "name": "审核.txt",
     "path": "审核.txt",
     "type": "text"
+  },
+  {
+    "name": "领蒋的老蒋.jpg",
+    "path": "领蒋的老蒋.jpg",
+    "type": "image"
   }
 ]
