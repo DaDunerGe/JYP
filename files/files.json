@@ -495,6 +495,11 @@
         "type": "text"
       },
       {
+        "name": "优秀师资.txt",
+        "path": "老蒋语录/优秀师资.txt",
+        "type": "text"
+      },
+      {
         "name": "何为可爱.txt",
         "path": "老蒋语录/何为可爱.txt",
         "type": "text"
